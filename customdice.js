@@ -6,5 +6,5 @@ function randomDice(sides = 6) {
 if (!isNaN(input)) {
   console.log(randomDice(input));
 } else {
-  console.error("Input value is not a number");
+  console.error("Input balioa ez da zenbaki bat");
 }
