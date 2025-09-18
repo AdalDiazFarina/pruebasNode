@@ -14,7 +14,7 @@ fs.readFile(file, (err, data) => {
         if (err) {
             console.error('Error', err);
         } else {
-            console.log('Fichero guardado correctamente');
+            console.log('Fitxategia ongi gorde da');
         }
     })
 });
